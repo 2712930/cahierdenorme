@@ -1,0 +1,175 @@
+/* === Base === */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #606057; }
+.ecran { overflow: hidden; }
+.page { width: 1440px; height: 1024px; position: relative; overflow: hidden; background: #adaca7; color: #000; zoom: var(--zoom, 1); }
+.page > * { position: absolute; }
+img { display: block; width: 100%; height: 100%; object-fit: contain; }
+
+/* === Polices Adobe Fonts === */
+.titre { font-family: "pressio", sans-serif; font-weight: 500; line-height: 1.25; }
+.texte { font-family: "shuttleblock", sans-serif; font-weight: 500; line-height: 1.4; }
+.moyen { font-weight: 500; }
+b { font-weight: 600; }
+.auteur { display: block; font: 500 32px/1.4 "shuttleblock", sans-serif; }
+
+/* === Couverture === */
+#couverture .e1 { left: 855px; top: 741px; width: 576px; height: 179px; }
+#couverture .e2 { right: 39px; top: 894px; font-size: 40px; text-align: right; }
+#couverture .e3 { left: 0px; top: 0px; width: 1440px; height: 40px; background: #606057; }
+#couverture .e4 { left: 0px; top: 984px; width: 1440px; height: 40px; background: #606057; }
+
+/* === Présentation === */
+#presentation .e1 { left: 40px; top: 245px; width: 1360px; font-size: 48px; }
+#presentation .e2 { left: 40px; top: 348px; width: 1360px; font-size: 32px; }
+#presentation .e3 { left: 0px; top: 0px; width: 1440px; height: 40px; background: #606057; }
+#presentation .e4 { left: 0px; top: 984px; width: 1440px; height: 40px; background: #606057; }
+
+/* === Logo : conception === */
+#logo-conception .e1 { left: 40px; top: 60px; width: 1360px; font-size: 48px; }
+#logo-conception .e2 { left: 40px; top: 160px; width: 1360px; font-size: 32px; }
+#logo-conception .e3 { left: 435px; top: 293px; width: 570px; height: 356px; }
+#logo-conception .e3 img { object-fit: cover; }
+#logo-conception .e4 { left: 123px; top: 512px; width: 576px; height: 179px; }
+#logo-conception .e5 { left: 741px; top: 512px; width: 576px; height: 179px; }
+#logo-conception .e6 { left: 123px; top: 691px; width: 576px; height: 179px; }
+#logo-conception .e7 { left: 741px; top: 691px; width: 576px; height: 179px; }
+#logo-conception .e8 { left: 0px; top: 0px; width: 1440px; height: 40px; background: #606057; }
+#logo-conception .e9 { left: 0px; top: 984px; width: 1440px; height: 40px; background: #606057; }
+
+/* === Logo : zone et tailles === */
+#logo-zone .e1 { left: 40px; top: 60px; width: 1360px; font-size: 48px; }
+#logo-zone .e2 { left: 40px; top: 160px; width: 1360px; font-size: 32px; }
+#logo-zone .e3 { left: 96px; top: 559px; width: 624px; height: 194px; }
+#logo-zone .e4 { left: 776px; top: 438px; width: 624px; height: 194px; }
+#logo-zone .e5 { left: 933px; top: 656px; width: 309px; height: 96px; }
+#logo-zone .e6 { left: 1010px; top: 799px; width: 156px; height: 48px; }
+#logo-zone .e7 { left: 113px; top: 752px; width: 607px; height: 1px; background: #fff; }
+#logo-zone .e8 { left: 96px; top: 558px; width: 607px; height: 1px; background: #fff; }
+#logo-zone .e9 { left: 96px; top: 559px; width: 1px; height: 176px; background: #fff; }
+#logo-zone .e10 { left: 720px; top: 577px; width: 1px; height: 176px; background: #fff; }
+#logo-zone .e11 { left: 0px; top: 0px; width: 1440px; height: 40px; background: #606057; }
+#logo-zone .e12 { left: 0px; top: 984px; width: 1440px; height: 40px; background: #606057; }
+
+/* === Palette de couleurs === */
+#couleurs .e1 { left: 40px; top: 60px; width: 1360px; font-size: 48px; }
+#couleurs .e2 { left: 72px; top: 127px; width: 370px; height: 769px; background: #fff; }
+#couleurs .e3 { left: 87px; top: 139px; width: 339px; height: 329px; background: rgb(173,172,167); }
+#couleurs .e4 { left: 104px; top: 154px; width: 305px; font-size: 28px; }
+#couleurs .e5 { left: 87px; top: 468px; width: 339px; height: 82px; background: rgba(173,172,167,0.9); }
+#couleurs .e6 { left: 104px; top: 476px; width: 100px; font-size: 24px; }
+#couleurs .e7 { left: 87px; top: 550px; width: 339px; height: 82px; background: rgba(173,172,167,0.7); }
+#couleurs .e8 { left: 104px; top: 558px; width: 100px; font-size: 24px; }
+#couleurs .e9 { left: 87px; top: 632px; width: 339px; height: 82px; background: rgba(173,172,167,0.5); }
+#couleurs .e10 { left: 104px; top: 640px; width: 100px; font-size: 24px; }
+#couleurs .e11 { left: 87px; top: 714px; width: 339px; height: 82px; background: rgba(173,172,167,0.3); }
+#couleurs .e12 { left: 104px; top: 722px; width: 100px; font-size: 24px; }
+#couleurs .e13 { left: 87px; top: 796px; width: 339px; height: 82px; background: rgba(173,172,167,0.1); }
+#couleurs .e14 { left: 104px; top: 804px; width: 100px; font-size: 24px; }
+#couleurs .e15 { left: 535px; top: 127px; width: 370px; height: 769px; background: #fff; }
+#couleurs .e16 { left: 550px; top: 139px; width: 339px; height: 329px; background: rgb(132,131,121); }
+#couleurs .e17 { left: 567px; top: 154px; width: 305px; font-size: 28px; }
+#couleurs .e18 { left: 550px; top: 468px; width: 339px; height: 82px; background: rgba(132,131,121,0.9); }
+#couleurs .e19 { left: 567px; top: 476px; width: 100px; font-size: 24px; }
+#couleurs .e20 { left: 550px; top: 550px; width: 339px; height: 82px; background: rgba(132,131,121,0.7); }
+#couleurs .e21 { left: 567px; top: 558px; width: 100px; font-size: 24px; }
+#couleurs .e22 { left: 550px; top: 632px; width: 339px; height: 82px; background: rgba(132,131,121,0.5); }
+#couleurs .e23 { left: 567px; top: 640px; width: 100px; font-size: 24px; }
+#couleurs .e24 { left: 550px; top: 714px; width: 339px; height: 82px; background: rgba(132,131,121,0.3); }
+#couleurs .e25 { left: 567px; top: 722px; width: 100px; font-size: 24px; }
+#couleurs .e26 { left: 550px; top: 796px; width: 339px; height: 82px; background: rgba(132,131,121,0.1); }
+#couleurs .e27 { left: 567px; top: 804px; width: 100px; font-size: 24px; }
+#couleurs .e28 { left: 1000px; top: 127px; width: 370px; height: 769px; background: #fff; }
+#couleurs .e29 { left: 1015px; top: 139px; width: 339px; height: 329px; background: rgb(96,96,87); }
+#couleurs .e30 { left: 1032px; top: 154px; width: 305px; font-size: 28px; }
+#couleurs .e31 { left: 1015px; top: 468px; width: 339px; height: 82px; background: rgba(96,96,87,0.9); }
+#couleurs .e32 { left: 1032px; top: 476px; width: 100px; font-size: 24px; }
+#couleurs .e33 { left: 1015px; top: 550px; width: 339px; height: 82px; background: rgba(96,96,87,0.7); }
+#couleurs .e34 { left: 1032px; top: 558px; width: 100px; font-size: 24px; }
+#couleurs .e35 { left: 1015px; top: 632px; width: 339px; height: 82px; background: rgba(96,96,87,0.5); }
+#couleurs .e36 { left: 1032px; top: 640px; width: 100px; font-size: 24px; }
+#couleurs .e37 { left: 1015px; top: 714px; width: 339px; height: 82px; background: rgba(96,96,87,0.3); }
+#couleurs .e38 { left: 1032px; top: 722px; width: 100px; font-size: 24px; }
+#couleurs .e39 { left: 1015px; top: 796px; width: 339px; height: 82px; background: rgba(96,96,87,0.1); }
+#couleurs .e40 { left: 1032px; top: 804px; width: 100px; font-size: 24px; }
+#couleurs .e41 { left: 0px; top: 0px; width: 1440px; height: 40px; background: #606057; }
+#couleurs .e42 { left: 0px; top: 984px; width: 1440px; height: 40px; background: #606057; }
+
+/* === Typographie === */
+#typographie .e1 { left: 40px; top: 60px; width: 1360px; font-size: 48px; }
+#typographie .e2 { left: 40px; top: 160px; width: 1360px; font-size: 32px; }
+#typographie .e3 { left: 67px; top: 356px; width: 600px; font-size: 96px; }
+#typographie .e4 { left: 720px; top: 340px; width: 660px; font-size: 96px; }
+#typographie .e5 { left: 67px; top: 466px; width: 525px; font-size: 32px; }
+#typographie .e6 { left: 720px; top: 466px; width: 645px; font-size: 32px; }
+#typographie .e7 { left: 67px; top: 623px; width: 525px; font-size: 32px; }
+#typographie .e8 { left: 720px; top: 614px; width: 660px; font-size: 32px; }
+#typographie .e9 { left: 0px; top: 0px; width: 1440px; height: 40px; background: #606057; }
+#typographie .e10 { left: 0px; top: 984px; width: 1440px; height: 40px; background: #606057; }
+
+/* === Éléments graphiques === */
+#elements .e1 { left: 720px; top: 322px; width: 720px; height: 661px; background: #cececb; }
+#elements .e2 { left: 832px; top: 428px; width: 608px; height: 555px; background: #b0b0ab; }
+#elements .e3 { left: 958px; top: 544px; width: 482px; height: 439px; background: #90908a; }
+#elements .e4 { left: 1074px; top: 651px; width: 366px; height: 332px; background: #707068; }
+#elements .e5 { left: 1197px; top: 764px; width: 243px; height: 219px; background: #606057; }
+#elements .e6 { left: 0px; top: 872px; width: 720px; height: 111px; background: #cececb; }
+#elements .e7 { left: 1329px; top: 40px; width: 111px; height: 288px; background: #cececb; }
+#elements .e8 { left: 40px; top: 322px; width: 641px; font-size: 48px; }
+#elements .e9 { left: 40px; top: 424px; width: 641px; font-size: 32px; }
+#elements .e10 { left: 0px; top: 0px; width: 1440px; height: 40px; background: #606057; }
+#elements .e11 { left: 0px; top: 983px; width: 1440px; height: 40px; background: #606057; }
+
+/* === Imagerie === */
+#imagerie .e1 { left: 0px; top: 0px; width: 1440px; height: 1024px; }
+#imagerie .e1 img { object-fit: cover; }
+#imagerie .e2 { left: 40px; top: 60px; width: 1360px; font-size: 48px; }
+#imagerie .e3 { left: 40px; top: 160px; width: 552px; font-size: 32px; }
+#imagerie .e4 { left: 0px; top: 0px; width: 1440px; height: 40px; background: #606057; }
+#imagerie .e5 { left: 0px; top: 984px; width: 1440px; height: 40px; background: #606057; }
+
+/* === Utilisation du logo === */
+#utilisation .e1 { left: 40px; top: 60px; width: 1360px; font-size: 48px; }
+#utilisation .e2 { left: 187px; top: 186px; width: 475px; font-size: 36px; }
+#utilisation .e3 { left: 781px; top: 186px; width: 475px; font-size: 36px; }
+#utilisation .e4 { left: 786px; top: 633px; width: 475px; font-size: 36px; }
+#utilisation .e5 { left: 211px; top: 585px; width: 400px; font-size: 36px; }
+#utilisation .e6 { left: 781px; top: 245px; width: 486px; height: 281px; background: #fff; }
+#utilisation .e7 { left: 786px; top: 692px; width: 486px; height: 155px; background: #606057; }
+#utilisation .e8 { left: 792px; top: 256px; width: 464px; height: 260px; }
+#utilisation .e8 img { object-fit: cover; }
+#utilisation .e9 { left: 829px; top: 325px; width: 391px; height: 122px; }
+#utilisation .e10 { left: 833px; top: 709px; width: 391px; height: 122px; }
+#utilisation .e11 { left: 167px; top: 252px; width: 391px; height: 122px; }
+#utilisation .e12 { left: 167px; top: 404px; width: 391px; height: 122px; }
+#utilisation .e13 { left: 187px; top: 674px; width: 391px; height: 122px; }
+#utilisation .e14 { left: 187px; top: 796px; width: 391px; height: 122px; }
+#utilisation .e15 { left: 0px; top: 0px; width: 1440px; height: 40px; background: #606057; }
+#utilisation .e16 { left: 0px; top: 984px; width: 1440px; height: 40px; background: #606057; }
+
+/* === À ne pas faire === */
+#interdits .e1 { left: 479px; top: 237px; width: 454px; height: 302px; }
+#interdits .e2 { left: 40px; top: 60px; width: 1360px; font-size: 48px; }
+#interdits .e3 { left: 56px; top: 270px; width: 258px; font-size: 36px; }
+#interdits .e4 { left: 479px; top: 189px; width: 258px; font-size: 36px; }
+#interdits .e5 { left: 979px; top: 225px; width: 258px; font-size: 36px; }
+#interdits .e6 { left: 36px; top: 562px; width: 381px; font-size: 36px; }
+#interdits .e7 { left: 479px; top: 593px; width: 258px; font-size: 36px; }
+#interdits .e8 { left: 979px; top: 593px; width: 305px; font-size: 36px; }
+#interdits .e9 { left: 141px; top: 339px; width: 89px; height: 28px; }
+#interdits .e10 { left: 479px; top: 319px; width: 441px; height: 137px; }
+#interdits .e11 { left: 773px; top: 274px; width: 717px; height: 223px; }
+#interdits .e12 { left: 20px; top: 662px; width: 441px; height: 137px; }
+#interdits .e13 { left: 479px; top: 642px; width: 441px; height: 137px; }
+#interdits .e14 { left: 479px; top: 642px; width: 441px; height: 137px; background: none; border: 1px solid #000; }
+#interdits .e15 { left: 952px; top: 603px; width: 461px; height: 282px; }
+#interdits .e16 { left: 0px; top: 0px; width: 1440px; height: 40px; background: #606057; }
+#interdits .e17 { left: 0px; top: 984px; width: 1440px; height: 40px; background: #606057; }
+
+/* === Mockup papeterie === */
+#mockup .e1 { left: 40px; top: 60px; width: 1360px; font-size: 48px; }
+#mockup .e2 { left: 0px; top: 130px; width: 1440px; height: 833px; }
+#mockup .e2 img { object-fit: cover; }
+#mockup .e3 { left: 0px; top: 0px; width: 1440px; height: 40px; background: #606057; }
+#mockup .e4 { left: 0px; top: 984px; width: 1440px; height: 40px; background: #606057; }
+.nom { font-size: 32px; }
